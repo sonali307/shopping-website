@@ -1,0 +1,1691 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+.box{
+    height: 70px;
+    width: 960vh;
+    border: 1px solid white;
+    padding: 20px 30px;
+    background-color:blue;
+    margin: auto;  
+    position: relative;
+}
+.per{
+    position: relative;
+    left: 100px;
+    font-size: 20px;
+    font-weight: 20px;
+    bottom: 0px;
+    text-align: center;
+    padding: 10px 40px 20px 30px;
+
+}
+
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+    margin-left: 200px;
+    display: flex;
+    position:relative;    
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+}
+nav ul li a:hover{
+    color: orange;
+}
+
+.icon{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    left: 700px;
+}
+.icon h3{
+    margin-right: auto;
+    position: relative;
+    top: 2px;
+    font-size: 30px;
+    font-weight: 30px;
+    left: 50px;
+
+
+}
+.icon h4{
+    margin-right: auto;
+}
+
+.icon i{
+    font-size:22px;
+    margin-left:40px;
+    cursor: pointer;
+
+}
+.search{
+    border-radius: 30px;
+    border: 1px solid black;
+    padding: 20px 30px;
+    position: relative;
+    right: 200px;
+
+}
+
+.you{
+   padding: 20px; 
+   text-align: center;
+   margin-top:40px;
+   border-color: white;
+}
+h1{
+    text-decoration:none;
+    color: black;
+    font-size: 50px;
+    margin-top: 0px;
+    position: relative;
+    bottom: 300px;
+    
+}
+.pr{
+    
+    text-align: center;
+    padding: 10px  20px 10px 30px;
+    border-radius: 20px ;
+    margin-top: 350px;
+    margin-left: 30px;
+    color: blue;
+    background-color:azure;
+    font-size: 20px;
+    font-weight: 30px;
+}
+p{
+    text-decoration: none;
+    color: black;
+    margin-top: 0px;
+    position: relative;
+    bottom: 280px;
+}
+.t{
+    padding: 20px 30px 40px 30px;
+    border-radius: 20px ;
+    margin-top: 100px;
+    justify-content: space-between;
+    margin-left: 30px;
+    color:white;
+    background-color: blue;
+    cursor: pointer;
+    border: none;
+    transition: 0.3;
+    height: 40px;
+    font-size: 20px;
+    font-weight: 30px;
+    position: relative;
+    bottom: 340px;
+}
+    
+.t:hover{
+    background-color: darkblue;
+    transform: translateY(-5px);
+    box-shadow: 0.5px 15px darkblue;
+}
+
+  .s{
+    height: 40px;
+    padding: 20px 30px 40px 30px;
+    border-radius: 20px ;
+    margin-top: 30px;
+    justify-content: space-between;
+    margin-left: 30px;
+    color:black;
+    background-color: white;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 30px;
+    position: relative;
+    bottom:340px;
+  } 
+  .s:hover{
+     background-color:white;
+    transform: translateY(-5px);
+    box-shadow: 0.5px 15px white; 
+    color: blue;
+    border:1px solid blue;
+}
+.parent{
+    display: flex;
+    padding: 20px;
+    transition: 0.3;
+    cursor: pointer;
+
+}
+.parent:hover{
+    background-color: white;
+    transform:translateY(-10px) ;
+    border-color: blue;
+
+}
+.img1{
+    padding: 20px;
+    border-radius: 30px;
+    height: 400px;
+    width: 370px;
+    color: black;
+    transition: 0.4s;
+    position: relative;
+    bottom: 300px;
+    margin-left: 100px;
+}
+.img1:hover{
+    border: 1px solid blue;
+    border-color: blue;
+    transform: scale(1.1);
+}
+.shirt{
+    height: 300px;
+    width: 300px;
+}
+button{
+    font-size: 20px;
+    font-weight: 20px;
+    background-color: blue;
+    color: white;
+    padding: 10px 10px 10px 10px;
+    border-radius: 20px ;
+    position: relative;
+    bottom: 320px;
+    right: 10px;
+}
+h3{
+   font-size: 25px;
+   font-weight: 20px;
+   position: relative;
+   bottom: 60px;
+}
+header{
+     font-size: 30px;
+     font-weight: 20px;
+     color:blue;
+     position: relative;
+     bottom: 60px;
+}
+.img2{
+    border: 1px solid blue;
+    padding: 20px;
+    border-radius: 30px;
+    height: 400px;
+    width: 370px;
+    color:black;
+    transition: 0.4s;
+    position: relative;
+    bottom: 300px;
+    margin-left: 100px;
+}
+.img2:hover{
+    border: 1px solid blue;
+    border-color: blue;
+    transform: scale(1.1);
+  
+}
+.shoes{
+    height: 300px;
+    width: 300px;
+}
+button1{
+    font-size: 20px;
+    font-weight: 20px;
+    background-color: blue;
+    color: white;
+    padding: 10px 10px 10px 10px;
+    border-radius: 20px ;
+    position: relative;
+    bottom: 310px;
+    right: 10px;
+}
+.elite{
+    font-size: 25px;
+   font-weight: 20px;
+   color: black;
+   position: relative;
+   bottom: 50px;
+   left: 50px;
+   right: 60px;
+}
+.two{
+    font-size: 30px;
+     font-weight: 20px;
+     color:blue;
+     position: relative;
+     bottom: 40px;
+     left: 30px;
+
+}
+.img3{
+    padding: 20px;
+    border-radius: 30px;
+    height: 400px;
+    width: 370px;
+    color: black;
+    transition: 0.4s;
+    position: relative;
+    bottom: 300px;
+    margin-left: 100px;
+
+}
+.img3:hover{
+    border: 1px solid blue;
+    border-color: blue;
+    transform: scale(1.1);
+}
+
+.shoes1{
+    height: 300px;
+    width: 300px;
+}
+button2{
+    font-size: 20px;
+    font-weight: 20px;
+    background-color: blue;
+    color: white;
+    padding: 10px 10px 10px 10px;
+    border-radius: 20px ;
+    position: relative;
+    bottom: 310px;
+    right: 10px;
+}
+.node{
+    font-size: 25px;
+   font-weight: 20px;
+   position: relative;
+   bottom: 60px;
+}
+header2{
+    font-size: 30px;
+     font-weight: 20px;
+     color:blue;
+     position: relative;
+     bottom: 60px;
+}
+.child{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    border: 1px solid;
+    border-radius: 30px;
+    background-color: azure;
+    width: 1000px;
+    height: 100px;
+    margin: auto;
+    position: relative;
+    bottom: 200px;
+    font-size: 20px;
+    font-weight: 20px;
+}
+.parent2{
+    
+    height:500px;
+    width: 900px;
+    position: relative;
+    left: 250px;
+    padding:30px ;
+
+}
+.good{
+    height: 500px;
+    width: 1000px;
+    position: relative;
+     right:200px;
+     left: 10px;
+     bottom: 150px;
+    text-align: center;
+    cursor: pointer;
+    padding: 30px 30px 30px 30px;
+}
+.good:hover{
+    transform: scale(1.1);
+    color: white;
+}
+button7{
+    color: white;
+    background-color: blue;
+    height: 90px;
+    width: 60px;
+    padding: 10px;
+    border-radius: 10px;
+    position: relative;
+    bottom: 520px;
+    left:40px;
+    margin-left:30px;
+    font-size: 15px;
+    font-weight: 15px;
+}
+h7{
+    font-size: 40px;
+    font-weight:40px;
+    position: relative;
+    bottom: 450px;
+    right: 90px;
+    color:white;
+}
+.face{
+    font-size: 20px;
+    font-weight: 20px;
+    color:white;
+    position: relative;
+    left:70px;
+    bottom: 430px;
+}
+button9{
+    background-color:white;
+    color: black;
+    transition: 0.4s;
+    position: relative;
+    bottom: 350px;
+    left: 60px;
+    font-size: 20px;
+    font-weight: 20px;
+    padding: 20px 30px 20px 10px;
+}
+button9:hover{
+    background-color: blue;
+}
+.parent3{
+    padding: 30px;
+    margin: 30px;
+    display: flex;  
+}
+.btn9:hover{
+    color: white;
+    font-size: 20px;
+   font-size: 20px;
+   
+}
+
+
+.best{
+    height:400px;
+    width:800px;
+    position: relative;
+    left: 60px;
+}
+.best:hover{
+    transform: scale(1.1);
+}
+h8{
+    font-size: 30px;
+    font-weight:30px;
+    position: relative;
+    top: 250px;
+    right: 200px;
+    color: white;
+    margin-left: 30px;
+
+}
+p3{
+    font-size:15px;
+    font-weight:15px;
+    position: relative;
+    top: 320px;
+    right: 350px;
+    bottom: 30px;
+    color: white;
+}
+.best1{
+    height: 400px;
+    width: 400px;
+    position: relative;
+    right: 70px;
+}
+.best1:hover{
+    transform: scale(1.1);
+}
+header6{
+    font-size: 30px;
+    font-weight:30px;
+    position: relative;
+    color: black;
+    top: 170px;
+    right:430px;
+}
+p4{
+    font-size: 15px;
+    font-weight:15px;
+    position: relative;
+    top: 240px;
+    right:550px;
+    bottom: 300px;
+}
+.best2{
+    height: 400px;
+    width: 400px;
+    position: relative;
+    right: 160px;
+}
+.best2:hover{
+    transform: scale(1.1);
+}
+header7{
+    font-size: 30px;
+    font-weight:30px;
+    position: relative;
+    color: white;
+    top: 230px;
+    right:480px;
+}
+p5{
+    font-size: 15px;
+    font-weight: 15px;
+     position: relative;
+    top: 300px;
+    right:580px;
+    bottom: 300px;
+    color: white;
+}
+
+.best3{
+    height:400px;
+    width: 400px;
+    position: relative;
+    right: 260px;
+   top: 0px;
+
+}
+.best3:hover{
+   transform: scale(1.1);
+
+}
+header8{
+   font-size: 35px;
+    font-weight:35px;
+    position: relative;
+    color: white;
+    top: 190px;
+    right:640px;
+    bottom: 80px;
+}
+p6{
+    font-size: 15px;
+    font-weight: 15px;
+     position: relative;
+    top: 310px;
+    right:730px;
+    bottom: 300px;
+    color:white;
+
+}
+.shop{
+    border: 1px solid wheat;
+    height: 400px;
+    width: 700px;
+    position: relative;
+    left: 20px;
+    top: 200px; 
+}
+.shop:hover{
+    border: 1px solid blue;
+    
+}
+header1{
+    font-size: 50px;
+    font-weight: 50px;
+    color: black;
+    position: relative;
+    top: 40px;
+    left: 700px;
+    
+}
+.line{
+    color: blue;
+    position: relative;
+    left: 750px;
+    top: 70px;
+    bottom: 60px;
+}
+p8{
+    font-size: 16px;
+    font-weight:10px;
+    position: relative;
+    bottom: 130px;
+    left: 450px;
+}
+.google{
+    height: 400px;
+    width: 340px;
+    position: relative;
+    left: 1px;
+    bottom: 20px;
+}
+.google:hover{
+    transform: scale(1.1);
+}
+.btn3{
+    color: white;
+    background-color: darkblue;
+    font-size: 20px;
+    font-weight:15px;
+    border-radius: 30px;
+    position: absolute;
+    right: 540px;
+   top: 10px;
+   padding: 10px 10px 20px 10px;
+    height: 40px;
+    width: 150px;           
+}
+h4{
+    color: blue;
+    font-size: 20px;
+    font-weight:20px;
+    display: flex;
+    position: relative;
+    bottom: 400px;
+    left: 370px;
+}
+.p5{
+    font-size: 26px;
+    font-weight:30px;
+    position: relative;
+    left: 370px;
+  margin-top: -100px;
+}
+star{
+    position: relative;
+    bottom: 260px;
+    left: 370px;
+
+}
+.dollar{
+    color: blue;
+    font-size: 30px;
+    font-weight: 30px;
+    position: relative;
+    left: 380px;
+    margin-top: 70px;
+
+}
+.color{
+    justify-content:space-evenly;
+    display: flex;
+    margin-top: 40px;
+    position: relative;
+
+}
+.color,.c1,.c2,.c3{
+    height:20px;
+    width: 20px;
+    border-radius: 50%;
+    bottom:150px;
+    left: 190px;
+    display: grid;
+    grid-template-columns:repeat(3,22px);
+    gap: 10px;  
+    
+}
+.c1{
+    background-color: blue;
+    position: relative;
+    border: 1px solid black;
+     
+}
+.c2{
+    background-color: green;
+    position: relative;
+    border: 1px solid black;
+}
+.c3{
+    background-color: red;
+    position: relative;
+    border: 1px solid black;
+
+}
+
+button8{
+    color: blue;
+    border-radius: 20px;
+    font-size:20px;
+    font-weight:15px;
+    position: relative;
+    bottom: 260px;
+    left: 360px;
+    background-color: lightskyblue;
+    height:90px;
+    width: 30px;
+    padding: 20px 50px;
+    
+}
+button8:hover{
+    background-color: blue;
+    color: white;
+    transform: scale(1.1);
+}
+.sign{
+    border: 1px solid wheat;
+    height: 400px;
+    width: 670px;
+    position: relative;
+     left: 800px;
+     bottom: 610px;
+}
+.sign:hover{
+    border: 1px solid blue;
+}
+.bag{
+    height: 400px;
+    width: 350px;
+    position: relative;
+    left: 0px;
+    right: 800px;   
+}
+.bag:hover{
+    transform: scale(1.1);
+}
+.btn4{
+    color: white;
+    background-color: red;
+    font-size: 20px;
+    font-weight:15px;
+    border-radius: 30px;
+    position: absolute;
+    left: 20px;
+   top: 30px;
+   padding: 10px 10px 20px 10px;
+    height: 40px;
+    width: 110px;           
+}
+h5{
+    color: blue;
+    font-size: 20px;
+    font-weight:20px;
+    display: flex;
+    position: relative;
+    bottom: 390px;
+    left: 370px;
+    right: 50px;
+}
+.p6{
+    font-size: 26px;
+    font-weight:30px;
+    position: relative;
+    left: 370px;
+  margin-top: -100px;
+  
+}
+star1{
+    position: relative;
+    bottom: 260px;
+    left: 370px;
+}
+.add{
+    color: blue;
+    font-size: 30px;
+    font-weight: 30px;
+    position: relative;
+    left: 370px;
+    margin-top: 60px;
+}
+.top{
+    justify-content:space-evenly;
+    display: flex;
+    margin-top: 10px;
+    position: relative;
+    left: 40px;
+}
+.top,.c4,.c5,.c6{
+    height:20px;
+    width: 20px;
+    border-radius: 50%;
+    bottom:140px;
+    left: 190px;
+    display: grid;
+    grid-template-columns:repeat(3,22px);
+    gap: 10px;  
+}
+.c4{
+    background-color: black;
+    position: relative;
+    border: 1px solid black;
+}
+.c5{
+   background-color:orange;
+    position: relative;
+    border: 1px solid black;     
+}
+.c6{
+    background-color:violet;
+    position: relative;
+    border: 1px solid black;
+}
+.to{
+    color: blue;
+    font-size: 15px;
+    font-weight: 15px;
+    background-color:skyblue;
+    height: 70px;
+    width: 200px;
+    position: relative;
+    left:370px;
+    margin-top: 80px;
+    
+    
+}
+.to:hover{
+    background-color: blue;
+    color: white;
+}
+.chain{
+    border: 1px solid wheat;
+    height: 400px;
+    width: 700px;
+    position: relative;
+     left: 20px;
+     bottom: 560px;
+     margin-top: 800px;
+
+}
+.chain:hover{
+    border: 1px solid blue;
+}
+.pen{
+    height: 360px;
+    width: 350px;
+    position: relative;
+    left:0px;
+    right:60px; 
+    top: 30px; 
+}
+.pen:hover{
+    transform: scale(1.1);
+}
+.three{
+    color: blue;
+    font-size: 20px;
+    font-weight: 20px;
+    position: relative;
+    left: 400px;
+}
+.con{
+  font-size: 30px;
+  font-weight: 30px;
+  position: relative;
+  left: 400px;
+}
+.con:hover{
+    color: blue;
+}
+star3{
+    position: relative;
+    bottom:270px;
+    left: 400px;
+}
+.del{
+    color: blue;
+    font-size: 20px;
+    font-weight: 20px;
+    position: relative;
+    left: 400px;
+    margin-top: 45px;
+    
+}
+.down{
+    justify-content:space-evenly;
+    display: flex;
+    margin-top: 15px;
+    position: relative;
+    margin-left: 20px;
+}
+.down,.c7,.c8,.c9{
+    height:20px;
+    width: 20px;
+    border-radius: 50%;
+    bottom:150px;
+    left: 190px;
+    display: grid;
+    grid-template-columns:repeat(3,22px);
+    gap: 10px;  
+
+}
+.c7{
+    background-color:red;
+    position: relative;
+    border: 1px solid black;
+
+}
+.c8{
+    background-color: skyblue;
+    position: relative;
+    border: 1px solid black;
+
+}
+.c9{
+    background-color: green;
+    position: relative;
+    border: 1px solid black;
+
+}
+.short{
+    color: blue;
+    font-size: 15px;
+    font-weight: 15px;
+    background-color:skyblue;
+    height: 60px;
+    width: 190px;
+    position: relative;
+    left:360px;
+    bottom: 260px;
+    
+}
+.short:hover{
+    background-color: blue;
+    color: white;
+}
+.box1{
+      border: 1px solid wheat;
+    height: 400px;
+    width: 670px;
+    position: relative;
+     left: 800px;
+     bottom: 640px;
+
+}
+.box1:hover{
+    border: 1px solid blue;
+}
+.port{
+     height: 400px;
+    width: 350px;
+    position: relative;
+
+}
+.port:hover{
+    transform: scale(1.1);
+}
+.pop{
+    background-color: orange;
+    color: black;
+    font-size: 20px;
+    font-weight: 10px;
+    position: relative;
+    right: 340px;
+    margin-bottom: 70px;
+
+}
+.nature{
+    font-size: 20px;
+    font-weight: 20px;
+    color: blue;
+    position: relative;
+    left: 400px;
+    bottom:420px;    
+}
+.at{
+    font-size: 20px;
+    font-weight: 20px;
+    left: 400px;
+    position: relative;
+    bottom:390px;
+    
+}
+.at:hover{
+    color: blue;
+
+}
+star4{
+    position: relative;
+    left: 400px;
+    bottom: 370px;
+
+}
+.four{
+    font-size: 20px;
+    font-weight: 20px;
+    color: blue;
+    left: 400px;
+    position: relative;
+    bottom: 360px;
+
+}
+.sit{
+    justify-content:space-evenly;
+    display: flex;
+    position: relative;
+    
+    
+}
+.sit,.c10,.c11,.c12{
+    height:20px;
+    width: 20px;
+    border-radius: 50%;
+    bottom:170px;
+    left: 200px;
+    display: grid;
+    grid-template-columns:repeat(3,22px);
+    gap: 10px;  
+
+}
+.c10{
+    background-color:gray;
+    position: relative;
+    border: 1px solid black;
+}
+.c11{
+    background-color:violet;
+    position: relative;
+    border: 1px solid black;
+}
+.c12{
+     background-color:orange;
+    position: relative;
+    border: 1px solid black;
+}
+.hand{
+    color: blue;
+    font-size: 15px;
+    font-weight: 15px;
+    background-color:skyblue;
+    height: 60px;
+    width: 190px;
+    position: relative;
+    left:380px;
+    margin-bottom:430px;
+    
+}
+.hand:hover{
+    background-color: blue;
+    color: white;
+}
+.box2{
+    padding: 20px 30px 30px20px;
+    position: relative;
+    bottom: 100px;
+    text-align: center;
+    left: 100px;
+
+}
+.pick{
+    border-radius: 30px;
+    height: 50px;
+    width: 190px;
+    font-size: 18px;
+    font-weight:15px;
+    transform:  all 1s;
+    background-color: white;
+    color:white;
+    justify-content: space-between;
+    margin-left: 220px;
+    background-color: blue;
+    right: 200px;
+}
+    
+.size{
+    height: 50px;
+    width: 180px;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: 15px;
+    transform:  all 1s;
+    background-color: white;
+    color: black;
+    position: relative;
+    right: 150px;
+    justify-content: space-between;
+}
+.size:hover{
+    color: black;
+    border: 1px solid blue;
+    background-color: azure;
+}
+.size1{
+    height: 50px;
+    width: 190px;
+    font-size: 18px;
+    font-weight:15px;
+    transform:  all 1s;
+    background-color: white;
+    color: black;
+    position: relative;
+    right: 130px;
+    border-radius: 30px;
+    justify-content: space-between;
+}
+.size1:hover{
+    color:black;
+    border: 1px solid blue;
+    background-color: azure;
+}
+.box3{
+    display: flex;
+    border: 1px solid wheat;
+    height: 480px;
+    width: 450px;
+    position: relative;
+    left: 40px;
+    bottom: 340px;
+}
+.box3:hover{
+    border: 1px solid blue;
+}
+.daily{
+    height: 350px;
+    width: 350px;
+    display: flex;
+}
+.daily:hover{
+    transform: scale(1.1);
+}
+
+.new{
+    color: white;
+    background-color: blue;
+    height: 44px;
+    width: 84px;
+    position: relative;
+    top: 50px;
+    left: 20px;
+}
+.six{
+    font-size: 25px;
+    white-space: nowrap;
+    position: relative;
+    top: 360px;
+    right: 390px;
+    
+}
+star7{
+    position: relative;
+    top: 400px;
+    right: 610px;
+
+}
+.fir{
+    color: blue;
+    font-size: 20px;
+    font-weight: 20px;
+    position: relative;
+    top: 430px;
+    right: 740px;
+}
+.box4{
+    display: flex;
+    border: 1px solid wheat;
+    height: 480px;
+    width: 450px;
+    position: relative;
+    left: 550px;
+    bottom: 820px;
+    
+
+}
+.box4:hover{
+      border: 1px solid blue;
+}
+.daily1{
+     height: 350px;
+    width: 350px;
+    display: flex;
+}
+.daily1:hover{
+    transform: scale(1.1);
+}
+
+.seven{
+    font-size: 25px;
+    white-space: nowrap;
+    position: relative;
+    top: 360px;
+    right: 340px;
+}
+star8{
+   position: relative;
+    top: 400px;
+    right: 580px;
+}
+.fir1{
+      color: blue;
+    font-size: 20px;
+    font-weight: 20px;
+    position: relative;
+    top: 430px;
+    right: 720px;
+}
+.box5{
+    display: flex;
+    border: 1px solid wheat;
+    height: 480px;
+    width: 450px;
+    position: relative;
+    left: 1060px;
+    bottom: 1300px;
+
+}
+.box5:hover{
+     border: 1px solid blue;
+}
+.daily2{
+    height: 350px;
+    width: 350px;
+    display: flex;
+}
+.daily2:hover{
+    transform: scale(1.1);
+}
+.eight{
+     font-size: 25px;
+    white-space: nowrap;
+    position: relative;
+    top: 360px;
+    right: 330px;
+    
+}
+star9{
+    position: relative;
+    top: 400px;
+    right: 530px;
+}
+.fir2{
+    color: blue;
+    font-size: 20px;
+    font-weight: 20px;
+    position: relative;
+    top: 430px;
+    right: 640px;
+}
+.box6{
+    padding: 30px 20px 20px;
+    border: 1px solid navy;
+    background-color: pink;
+    height: 800px;
+    width: 600px;
+    position: relative;
+    bottom: 1000px;
+    left: 40px;
+    border-radius: 30px;
+
+}
+.up{
+    border-radius: 30px;
+    font-size: 20px;
+    font-weight: 20px;
+    height: 47px;
+    width: 480px;
+    color: white;
+    background-color: navy;
+    position: relative;
+    top: 40px;
+    left: 40px;
+}
+.deal{
+    color:black;
+    position: relative;
+    top: 80px;
+    color: white;
+    font-size: 70px;
+    left: 30px;
+
+}
+.curve{
+    font-size: 20px;
+    font-weight: 20px; 
+     position: relative;
+     top: 100px;
+     color: white;
+     left: 30px;
+}
+.set{
+    font-size: 20px;
+    font-weight: 20px;
+    color: white;
+    position: relative;
+    top: 180px;
+    left: 30px;
+}
+
+.time{
+    font-size: 20px;
+    font-weight: 20px;
+    position: relative;
+    top: 570px;
+    left: 30px;
+    border: 1px solid blue;
+    transition: all 2s;   
+}
+.slow{
+    background-color: white;
+    color: blue;
+    border-radius: 20px;
+    position: relative;
+    top: 300px;
+    left: 30px;
+    height: 50px;
+    width: 220px;
+}
+.slow:hover{
+    transform: scale(1.1);
+    border:  1px solid blue;
+
+}
+.fast{
+    color: white;
+    border: 1px solid orange;
+    position: relative;
+    top: 300px;
+    left: 40px;
+    height: 50px;
+    width: 220px;
+
+}
+.fast:hover{
+    border: 1px solid orange;
+    transform: scale(1.1);
+}
+.fast1{
+    border: 1px solid wheat;
+    height: 480px;
+    width: 370px;
+    position: relative;
+    left: 670px;
+    bottom: 2000px;
+
+}
+.fast1:hover{
+    border: 1px solid blue;
+}
+
+.blue{
+    height: 280px;
+    width: 270px;
+    position: relative;
+    left: 40px;
+    top: 20px;
+
+}
+.blue:hover{
+    transform: scale(1.1);
+}
+.month{
+   position: relative;
+   bottom: 270px;
+   left: 230px;
+}
+.month:hover{
+    border: 1px solid red;
+}
+star10{
+    position: relative;
+     top: 14px;
+      left: 50px;  
+
+}
+.white{
+    font-size: 20px;
+    font-weight: 20px;
+    position: relative;
+    left: 50px;
+    top: 26px;
+    
+
+}
+.card{
+    position: relative;
+    left: 60px;
+    top: 30px;
+    color: blue;
+    font-size: 25px;
+    
+    
+}
+.screen{
+    position: relative;
+    left: 40px;
+    margin-top: 350px;
+    height: 60px;
+    width: 300px;
+    background-color: azure;
+    color: blue;
+    
+}
+.screen:hover{
+    background-color: blue;
+    transform:scale(1.1);
+    color: white;
+}
+.fast2{
+     border: 1px solid wheat;
+    height: 480px;
+    width: 370px;
+    position: relative;
+    left: 1100px;
+    
+    bottom: 2480px;
+
+}
+.fast2:hover{
+ border: 1px solid blue;
+}
+.soil1{
+       height: 280px;
+    width: 270px;
+    position: relative;
+    left: 40px;
+    top: 20px;
+
+}
+.soil1:hover{
+        transform: scale(1.1);
+}
+.month1{
+     position: relative;
+   bottom: 260px;
+   left: 200px;
+
+}
+.month1:hover{
+    border: 1px solid red;
+}
+star11{
+position: relative;
+     top: 14px;
+      left: 50px;
+}
+.black{
+     font-size: 20px;
+    font-weight: 20px;
+    position: relative;
+    left: 50px;
+    top: 26px;
+}
+.card1{
+    position: relative;
+    left: 60px;
+    top: 30px;
+    color: blue;
+    font-size: 25px;
+    
+
+}
+.screen1{
+     position: relative;
+    left: 40px;
+    margin-top: 350px;
+    height: 60px;
+    width: 300px;
+    background-color: azure;
+    color: blue;
+}
+.screen1:hover{
+         background-color: blue;
+    transform:scale(1.1);
+    color: white;
+}
+.fast3{
+     border: 1px solid wheat;
+    height: 480px;
+    width: 370px;
+    position: relative;
+    left: 670px;
+    bottom: 2420px;
+
+}
+.fast3:hover{
+      border: 1px solid blue;
+}
+.soil2{
+     height: 280px;
+    width: 270px;
+    position: relative;
+    left: 40px;
+    top: 20px;
+
+}
+.soil2:hover{
+      transform: scale(1.1);
+}
+.month2{
+     position: relative;
+   bottom: 260px;
+   left: 230px;
+}
+.month2:hover{
+    border: 1px solid red;
+}
+star12{
+    position: relative;
+     top: 14px;
+      left: 50px;
+
+}
+.grey{
+     font-size: 20px;
+    font-weight: 20px;
+    position: relative;
+    left: 50px;
+    top: 26px;
+}
+.card2{
+      position: relative;
+    left: 60px;
+    top: 30px;
+    color: blue;
+    font-size: 25px;
+    
+}
+.screen2{
+      position: relative;
+    left: 40px;
+    margin-top: 350px;
+    height: 60px;
+    width: 300px;
+    background-color: azure;
+    color: blue;
+}
+.screen2:hover{
+       background-color: blue;
+    transform:scale(1.1);
+    color: white;
+}
+.fast4{ 
+    border: 1px solid wheat;
+    height: 480px;
+    width: 370px;
+    position: relative;
+    left: 1100px;
+    bottom: 2900px;
+
+}
+.fast4:hover{
+     border: 1px solid blue;
+}
+.soil3{
+        height: 280px;
+    width: 270px;
+    position: relative;
+    left: 40px;
+    top: 20px;
+}
+.soil3:hover{
+       transform: scale(1.1);
+}
+.month3{
+       position: relative;
+   bottom: 270px;
+     left: 220px;
+
+}
+.month3:hover{
+    border: 1px solid red;
+}
+star13{
+       position: relative;
+     top: 14px;
+      left: 50px;
+
+}
+.bio{
+    font-size: 20px;
+    font-weight: 20px;
+    position: relative;
+    left: 50px;
+    top: 26px;
+}
+.card3{
+      position: relative;
+    left: 60px;
+    top: 30px;
+    color: blue;
+    font-size: 25px;
+    
+}
+.screen3{
+     position: relative;
+    left: 40px;
+    margin-top: 350px;
+    height: 60px;
+    width: 300px;
+    background-color: azure;
+    color: blue;
+
+}
+.screen3:hover{
+          background-color: blue;
+    transform:scale(1.1);
+    color: white;
+}
+
+.text{
+    height: 800px;
+    width: 1500px;
+   background-color: black;
+   position: relative;
+   left: 10px;
+   bottom: 2850px;
+   display: flex;
+   justify-content: space-between;
+   flex-wrap: wrap;
+}
+.sub{
+    position: relative;
+    bottom: 100px;
+    color:  white;
+    top: 290px;
+    right: 1200px;
+    height: 40px;
+    padding: 10px 70px 10px 10px;   
+    
+}
+.son{
+    font-size: 35px;
+    font-weight: 20px;
+    color: white;
+    position: relative;
+    top: 70px;
+    left: 60px; 
+    margin-right: 50px;
+    padding: 15px;
+
+}
+.son1{
+   font-size: 20px;
+    font-weight: 20px;
+    color: white;
+     position: relative;
+    top: 150px;
+    right: 300px;
+}
+.son3{
+ font-size: 25px;
+    font-weight: 20px;
+    color: white;
+    position: relative;
+    top: 250px;
+    right: 900px;
+
+}
+.top1{
+    font-size: 20px;
+    color:white;
+     position: relative;
+     bottom: 3540px;
+     left: 650px;
+    
+}
+top1 h2{
+    font-size: 30px;
+    position: relative;
+    
+}
+
+
+top1 ul{
+    position: relative;
+    top: 50px;
+    right: 100px;
+    color: white;
+}
+.top2{
+     font-size: 20px;
+    color: white;
+    position: relative;
+    bottom: 3700px;
+    left: 900px;
+
+}
+top2 h2{
+    font-size: 30px;
+    color: white;
+}
+top2 ul{
+
+   color: white;
+    
+}
+.top3{
+    font-size: 20px;
+    color: white;
+    position: relative;
+    bottom: 3100px;
+    left: 1200px;
+    
+
+}
+top3 h2{
+    font-size: 30px;
+    
+    position: relative;
+    bottom:50px;
+    
+    
+}
+
+.ap{
+    font-size: 20px;
+    height: 50px;
+    position: relative;
+    bottom: 700px;
+    right: 100px;
+}
+.ap1{
+   font-size: 20px;
+    height: 50px;
+    position: relative;
+    bottom: 700px;
+    right: 50px;
+    
+}
+.map{
+    position: relative;
+    bottom: 800px;
+    color: white;
+    right: 60px;
+}
+
+
+
+
+
+  
+
+
